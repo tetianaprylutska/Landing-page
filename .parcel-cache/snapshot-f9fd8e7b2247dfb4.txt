@@ -24,7 +24,7 @@
 83C:\projects\landing-page\node_modules\lmdb\node_modules\node-addon-api\node_api.gyp133973979793781960 0
 56C:\projects\landing-page\node_modules\tslib\package.json133973979796853930 0
 35C:\projects\landing-page\src\styles134033789649338025 1
-29C:\projects\landing-page\dist134072950838404497 1
+29C:\projects\landing-page\dist134083908106688493 1
 47C:\projects\landing-page\node_modules\is-number133973979794992230 1
 54C:\projects\landing-page\node_modules\clone\.npmignore133973979793915140 0
 80C:\projects\landing-page\node_modules\caniuse-lite\data\features\imagecapture.js133973979862493098 0
@@ -117,7 +117,7 @@
 78C:\projects\landing-page\node_modules\lmdb\dependencies\lmdb-data-v1\libraries133973979793405769 1
 58C:\projects\landing-page\node_modules\is-glob\package.json133973979794573389 0
 77C:\projects\landing-page\node_modules\caniuse-lite\data\features\css3-attr.js133973979841224487 0
-46C:\projects\landing-page\src\styles\style.scss134033809572289573 0
+46C:\projects\landing-page\src\styles\style.scss134083907581351576 0
 69C:\projects\landing-page\node_modules\caniuse-lite\data\regions\MY.js133973979890169019 0
 53C:\projects\landing-page\node_modules\globals\license133973979792992742 0
 53C:\projects\landing-page\src\styles\utils\mixins.scss134035555725073583 0
@@ -2594,7 +2594,7 @@
 81C:\projects\landing-page\node_modules\@parcel\utils\test\input\config\config.json133973979812655905 0
 57C:\projects\landing-page\node_modules\braces\package.json133973979797364876 0
 54C:\projects\landing-page\node_modules\braces\README.md133973979797682855 0
-55C:\projects\landing-page\dist\landing-page.38ec9247.css134035555229678444 0
+55C:\projects\landing-page\dist\landing-page.38ec9247.css134083908106646176 0
 59C:\projects\landing-page\node_modules\braces\lib\compile.js133973979794041000 0
 61C:\projects\landing-page\node_modules\@parcel\fs\src\index.js133973979796970465 0
 61C:\projects\landing-page\node_modules\@swc\helpers\_\_extends133973979842929031 1
@@ -3419,7 +3419,7 @@
 69C:\projects\landing-page\node_modules\@parcel\plugin\src\PluginAPI.js133973979794874976 0
 63C:\projects\landing-page\node_modules\@parcel\packager-wasm\lib133973979795983373 1
 67C:\projects\landing-page\node_modules\@parcel\packager-wasm\LICENSE133973979793209855 0
-59C:\projects\landing-page\dist\landing-page.38ec9247.css.map134035555229688443 0
+59C:\projects\landing-page\dist\landing-page.38ec9247.css.map134083908106678504 0
 62C:\projects\landing-page\node_modules\@parcel\packager-svg\lib133973979793975313 1
 72C:\projects\landing-page\node_modules\@parcel\core\lib\resolveOptions.js133973979828797842 0
 71C:\projects\landing-page\node_modules\@parcel\packager-svg\package.json133973979795609642 0
