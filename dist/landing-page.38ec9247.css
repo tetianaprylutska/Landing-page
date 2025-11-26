@@ -8,7 +8,6 @@
   justify-content: space-between;
   height: 100vh;
   display: flex;
-  display: none !important;
 }
 
 .header__title {
@@ -216,7 +215,7 @@
 
 .main {
   row-gap: 96px;
-  padding-block: 96px;
+  padding-block: 64px 96px;
   padding-inline: 20px;
   display: grid;
 }
@@ -242,6 +241,7 @@
 
 .section-title {
   text-align: left;
+  letter-spacing: 0;
   color: #1b2129;
   margin: 0 0 48px;
   font-size: 32px;
@@ -261,5 +261,18 @@
     margin-bottom: 56px;
     font-size: 48px;
   }
+}
+
+.product__title {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 140%;
+}
+
+.product__description {
+  letter-spacing: 0, 15px;
+  paragraph-spacing: 1px;
+  font-size: 16px;
+  line-height: 140%;
 }
 /*# sourceMappingURL=landing-page.38ec9247.css.map */
